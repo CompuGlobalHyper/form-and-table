@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
+    <title>Four-m</title>
+</head>
+<body>
+    <nav></nav>
+    <main>
+        <div class="header"></div>
+        <form action="" method="get" autocomplete="on">
+            <label for="first-name">First Name:<input type="text" id="first-name" class="name" name="first_name" minlength="4" maxlength="4" title="Must be a four letter name" required></label>
+            <label for="last-name">Last Name:<input type="text" id="last-name" class="name" name="last_name"  minlength="4" maxlength="4" title="Must be a four letter name" required></label>
+            <label for="email">Email Address:<input type="email" id="email" class="email" name="email_address"  pattern="^[a-zA-Z]{4}@four-m\.com$" title="Email must be exactly 4 letters followed by @four-m.com" required></label>
+            <label for="telephone">Telephone:<input type="tel" id="telephone" class="telephone" name="phone_number"  pattern="444-444-4444" title="Only the digit 4 is allowed" placeholder="555-555-5555"></label>
+            <label for="password">Password:<input type="password" id="password" class="password" name="password"  minlength="4" maxlength="4" required></label>
+            <label for="password-confirm">Confirm Password:<input type="password" id="password-confirm" class="password" minlength="4" maxlength="4" required></label>
+            <fieldset>Occupation:
+                <label for="chef">Chef:<input type="radio" id="chef" class="occupation" value="chef"></label>
+                <label for="maid">Maid:<input type="radio" id="maid" class="occupation" value="maid"></label>
+                <label for="tech">Tech:<input type="radio" id="tech" class="occupation" value="tech"></label>
+                <label for="exec">Exec:<input type="radio" id="exec" class="occupation" value="exec"></label>
+                <label for="bard">Bard:<input type="radio" id="bard" class="occupation" value="bard"></label>
+                <label for="scry">Scry:<input type="radio" id="scry" class="occupation" value="scry"></label> 
+            </fieldset>
+            <label for="location">Location:</label>
+            <select id="locaton" name="location">
+                <option value="">--Select an option--</option>
+                <optgroup label="Ohio">
+                    <option value="lima">Lima</option>
+                    <option value="kent">Kent</option>
+                    <option value="troy">Troy</option>
+                </optgroup>
+                <optgroup label="Utah"></optgroup>
+                    <option value="moab">Moab</option>
+                    <option value="orem">Orem</option>
+                <optgroup label="Iowa"></optgroup>
+                    <option value="ames">Ames</option>
+            </select>
+        </form>
+        <table>
+            <caption></caption>
+            <tr>
+                <th></th>
+                <th>Nouns</th>
+                <th>Verbs</th>
+                <th>Adjectives</th>
+                <th>Names</th>
+                <th>Not Four Letters</th>
+            </tr>
+            <tr>
+                <th>Nouns</th>
+                <td></td>
+                <td>Seal</td>
+                <td>Fair</td>
+                <td>Rose</td>
+                <td>Trombone</td>
+            </tr>
+            <tr>
+                <th>Verbs</th>
+                <td>Bank</td>
+                <td></td>
+                <td>Lead</td>
+                <td>Mark</td>
+                <td>Bloviate</td>
+            </tr>
+            <tr>
+                <th>Adjectives</th>
+                <td>Palm</td>
+                <td>Cool</td>
+                <td></td>
+                <td>Gray</td>
+                <td>Big</td>
+            </tr>
+            <tr>
+                <th>Names</th>
+                <td>Lily</td>
+                <td>Jack</td>
+                <td>Ruby</td>
+                <td></td>
+                <td>Phineas</td>
+                
+            </tr>
+            <tr>
+                <th>Not Four Letters</th>
+                <td>Salad</td>
+                <td>Nap</td>
+                <td>Seethe</td>
+                <td>Mohammad</td>
+                <td></td>
+            </tr>
+        </table>
+
+    </main>
+    <footer>
+
+    </footer>
+    
+</body>
+</html>
