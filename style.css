@@ -6,12 +6,26 @@ body, html {
 
 *, *::before, *::after {
     font-family: 'Krub', sans-serif;
+    padding: 0;
+    margin: 0;
 }
 h1 {
     font-family: 'Bungee Shade', display;
     font-size: 3rem;
     color: navy;
 }
+
+h2 {
+    margin-top: 16px;
+}
+
+@media (max-width: 800px) {
+    h2 {
+        width: 70%;
+        margin: 12px auto;
+    }
+}
+
 
 h3 {
     font-family: 'Bungee', display;
@@ -20,6 +34,13 @@ h3 {
     padding-left: 10px;
     transition: transform 0.3s ease-in;
     color: black;
+}
+
+@media (max-width: 1000px) {
+    h3 {
+        font-size: 1rem;
+        margin: 16px 0;
+    }
 }
 h3:hover, h3:focus {
     transform: scale(1.2);
@@ -34,11 +55,24 @@ h3:hover, h3:focus {
     border-bottom: 4px solid navy;
 
 }
+
+@media (max-width: 800px) {
+    .nav-bar {
+        padding: 0 12px 0 12px;
+
+    }
+}
 .side-nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
     gap: 50px;
+}
+
+@media (max-width: 1000px) {
+    .side-nav {
+        display: block;
+    }
 }
 .header {
     display: flex;
@@ -46,19 +80,43 @@ h3:hover, h3:focus {
     align-items: center;
     color: black;
 }
+@media (max-width: 800px) {
+    .header {
+        display: block;
+        width: 100%;
+        margin: 0 auto;
+    }
+}
 .form {
     display: grid;
     grid-template-columns: repeat(2, 0.5fr);
-    margin: 0 300px;
+    margin: 0;
+    
+}
+.flex-form {
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 16px;
+}
+@media (max-width: 800px) {
+    .form {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        margin: 0;
+    }
 }
 
 .form-part {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 80px;
+    padding: 20px 30px;
 }
-
+@media (max-width: 1100px) {
+    .form-part {
+        padding: 25px 15px;
+    }
+}
 label {
     font-size: 1.2rem;
     color: black;
@@ -70,6 +128,11 @@ input.text{
     border-radius: 8px;
     border-color: navy;
     padding: 0.2rem;
+}
+@media (max-width: 1100px) {
+    input.text {
+        width: 30%;
+    }
 }
 input.text:hover, input.text:focus {
     outline: none;
@@ -95,14 +158,36 @@ input.text:user-invalid {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 32px;
     padding-top: 32px;
+}
+@media (max-width: 1300px) {
+    .bottom-half {
+        display: block;
+        padding-bottom: 16px;
+    }
 }
 .bottom-form {
     padding: 32px;
 }
+
+@media (max-width: 1100px) {
+    .bottom-form {
+        padding: 0;
+        margin: 0 auto;
+    }
+}
 fieldset {
-    margin: 0;
+    margin: 0 auto;
     width: 30%;
+}
+
+@media (max-width: 1100px) {
+    fieldset {
+        width: 80%;
+        margin: 0 auto;
+
+    }
 }
 legend {
     font-size: 1.3rem;
@@ -110,6 +195,11 @@ legend {
 .radio {
     display: grid;
     grid-template-columns: repeat(2, 0.5fr);
+}
+@media (max-width: 800px) {
+    .radio {
+        grid-template-columns: repeat(1, 1fr);
+    }
 }
 .radio-part {
     display: flex;
@@ -135,6 +225,11 @@ table {
     align-items: center;
 }
 
+@media (max-width: 800px) {
+    table {
+        font-size: 0.5rem;
+    }
+}
 td, th {
   border: 1px solid #999;
   padding: 0.5rem;
@@ -145,11 +240,17 @@ tbody tr:nth-child(even) {
   background: #eee;
 }
 
+td.blank {
+    background-color: #555;
+}
 th.thead {
     background-color: white;
 }
 td:hover { /* th:hover also if you wish */
   background: rgba(255, 255, 0, 0.3);
-
 }
+td.blank:hover { /* th:hover also if you wish */
+  background: #555
+}
+
 caption {padding-bottom: 32px;font-size: 1.2rem;}
